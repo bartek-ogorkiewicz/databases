@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# SQL*Plus
+afiedt.buf
+*.lst
+*.log
+
+# Edytory
+.vscode/
+.idea/
+*.swp
